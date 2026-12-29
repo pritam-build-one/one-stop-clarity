@@ -1,97 +1,114 @@
-<div align="center">
+<a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/banner-dark.webp"><img src="docs/art/banner-light.webp" width="100%" alt="One Stop Clarity. Your whole day, in one place. On your phone and laptop, with no sign-ups needed."></picture></a>
 
-<img src="icon-192.png" width="96" alt="One Stop Clarity icon">
+<p align="center"><br><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/open-dark.webp"><img src="docs/art/open-light.webp" width="230" alt="Open the live app"></picture></a>&nbsp;&nbsp;<a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/get-dark.webp"><img src="docs/art/get-light.webp" width="146" alt="Install it"></picture></a></p>
 
-# One Stop Clarity
+<p align="center">Tasks, calendar, habits, goals, water, a focus timer and money, all in one place.<br>Pick a part to see it in action. Click any animation to try it in the live app.</p>
 
-**Your tasks, calendar, habits, goals, water, focus timer and money, all in one place.**
+<p align="center">
+<a href="#today"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-today-dark.webp"><img src="docs/art/tile-today-light.webp" width="49%" alt="Today"></picture></a>
+<a href="#calendar"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-calendar-dark.webp"><img src="docs/art/tile-calendar-light.webp" width="49%" alt="Calendar"></picture></a>
+<a href="#habits"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-habits-dark.webp"><img src="docs/art/tile-habits-light.webp" width="49%" alt="Habits and goals"></picture></a>
+<a href="#money"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-money-dark.webp"><img src="docs/art/tile-money-light.webp" width="49%" alt="Money"></picture></a>
+<a href="#review"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-review-dark.webp"><img src="docs/art/tile-review-light.webp" width="49%" alt="Day review"></picture></a>
+<a href="#dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-dashboard-dark.webp"><img src="docs/art/tile-dashboard-light.webp" width="49%" alt="Dashboard"></picture></a>
+<a href="#themes"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-themes-dark.webp"><img src="docs/art/tile-themes-light.webp" width="49%" alt="Themes"></picture></a>
+<a href="#phone"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-phone-dark.webp"><img src="docs/art/tile-phone-light.webp" width="49%" alt="On your phone"></picture></a>
+</p>
 
-No account. No sign-up. Works on your phone and laptop.
+<a name="today"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-today-dark.webp"><img src="docs/art/head-today-light.webp" width="100%" alt="Today"></picture></h3>
 
-### [▶ Open the live app](https://pritam-build-one.github.io/one-stop-clarity/)
+<p align="center">Type <b>Swim 5 to 6 pm</b> and it lands in the right time slot. Your focus timer, water and habits are on the same screen.</p>
 
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/today.gif" width="900" alt="Ticking off a task, adding a swim from 5 to 6 pm, and logging a glass of water on the Today screen"></a>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/today.gif" width="100%" alt="Ticking off a task, adding a swim from 5 to 6 pm, and logging a glass of water"></a></p>
 
-*Click any animation to try it yourself.*
-
-</div>
-
-## What it does
-
-| | |
-|---|---|
-| ✅ **Today** | Type "Swim 5 to 6 pm" and it lands in the right time slot |
-| 📅 **Calendar** | A month view beside your day or week in time slots |
-| 🔥 **Habits and goals** | Track streaks, and split big goals into small steps |
-| 💰 **Money** | Log income and spending, and see where it went |
-| 💧 **Water** | Set your glass size and daily goal, then tap to log |
-| ⏱️ **Timer** | A focus timer with an alarm |
-| 🙂 **Day review** | Check in on your mood each morning, afternoon and evening |
-| 📊 **Dashboard** | Look back over your week, month, quarter or year |
-
-## Take the tour
-
-Open a section to see it in action.
-
-<details open>
-<summary><b>📅 Calendar: see where your time goes</b></summary>
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/calendar.gif" width="900" alt="Switching the calendar between the week and day views, then moving between months"></a>
-</details>
 
-<details>
-<summary><b>🔥 Habits and goals: keep the streak going</b></summary>
+<a name="calendar"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-calendar-dark.webp"><img src="docs/art/head-calendar-light.webp" width="100%" alt="Calendar"></picture></h3>
+
+<p align="center">The whole month beside your day or week in time slots.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/calendar.gif" width="100%" alt="Switching between the week and day views, then moving between months"></a></p>
+
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/habits.gif" width="900" alt="Marking a habit done for today, then finishing a step of a goal"></a>
-</details>
 
-<details>
-<summary><b>💰 Money: log an expense in a few taps</b></summary>
+<a name="habits"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-habits-dark.webp"><img src="docs/art/head-habits-light.webp" width="100%" alt="Habits and goals"></picture></h3>
+
+<p align="center">Keep streaks going, and split big goals into small steps.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/habits.gif" width="100%" alt="Marking a habit done for today, then finishing a step of a goal"></a></p>
+
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/money.gif" width="900" alt="Adding a food expense, then looking at where the money went"></a>
-</details>
 
-<details>
-<summary><b>🙂 Day review: notice how your days feel</b></summary>
+<a name="money"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-money-dark.webp"><img src="docs/art/head-money-light.webp" width="100%" alt="Money"></picture></h3>
+
+<p align="center">Log income and spending in a few taps, and see where it went.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/money.gif" width="100%" alt="Adding a food expense, then looking at where the money went"></a></p>
+
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/review.gif" width="900" alt="Choosing a mood for the afternoon and the evening"></a>
-</details>
 
-<details>
-<summary><b>📊 Dashboard: look back at your progress</b></summary>
+<a name="review"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-review-dark.webp"><img src="docs/art/head-review-light.webp" width="100%" alt="Day review"></picture></h3>
+
+<p align="center">Check in each morning, afternoon and evening, and notice how your weeks feel.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/review.gif" width="100%" alt="Choosing a mood for the afternoon and the evening"></a></p>
+
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/dashboard.gif" width="900" alt="Switching between week, quarter and month, then scrolling through the task and mood charts"></a>
-</details>
 
-<details>
-<summary><b>🎨 Themes: four colours, day or night</b></summary>
+<a name="dashboard"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-dashboard-dark.webp"><img src="docs/art/head-dashboard-light.webp" width="100%" alt="Dashboard"></picture></h3>
+
+<p align="center">Look back over your week, month, quarter or year.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/dashboard.gif" width="100%" alt="Switching between week, quarter and month, then scrolling through the charts"></a></p>
+
 <br>
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/themes.gif" width="900" alt="Turning on night mode and trying the rose, green and blue themes"></a>
-</details>
 
-<details>
-<summary><b>📱 On your phone</b></summary>
+<a name="themes"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-themes-dark.webp"><img src="docs/art/head-themes-light.webp" width="100%" alt="Themes"></picture></h3>
+
+<p align="center">Four colours, day or night.</p>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/themes.gif" width="100%" alt="Turning on night mode and trying the rose, green and blue themes"></a></p>
+
 <br>
-<div align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/phone.gif" width="320" alt="Moving between the Today, Calendar, Habits and Money tabs on a phone"></a></div>
-</details>
 
-*The animations use made-up entries.*
+<a name="phone"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-phone-dark.webp"><img src="docs/art/head-phone-light.webp" width="100%" alt="On your phone"></picture></h3>
 
-## Install it
+<p align="center">The same planner, with everything within reach of your thumb.</p>
 
-It's a web app, so there is no app store involved.
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/phone.gif" width="320" alt="Moving between the Today, Calendar, Habits and Money tabs on a phone"></a></p>
 
-- **Android (Chrome):** open the [live app](https://pritam-build-one.github.io/one-stop-clarity/) and tap **Install app**, or use the browser menu and choose **Add to Home screen**.
-- **iPhone (Safari):** open the live app, tap **Share**, then **Add to Home Screen**.
-- **Laptop (Chrome or Edge):** open the live app and click **Install app**.
+<br>
 
-## Your data stays with you
+<p align="center"><sub>The animations use made-up entries.</sub></p>
+
+<a name="install"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-install-dark.webp"><img src="docs/art/head-install-light.webp" width="100%" alt="Install it"></picture></h3>
+
+It's a web app, so there is no app store involved. Open the [live app](https://pritam-build-one.github.io/one-stop-clarity/), then:
+
+| Device | What to do |
+|:--|:--|
+| **Android**, in Chrome | Tap **Install app**, or choose **Add to Home screen** in the browser menu |
+| **iPhone**, in Safari | Tap **Share**, then **Add to Home Screen** |
+| **Laptop**, in Chrome or Edge | Click **Install app** |
+
+<a name="data"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-data-dark.webp"><img src="docs/art/head-data-light.webp" width="100%" alt="Your data stays with you"></picture></h3>
 
 - Entries are saved in your browser, on the device you're using. They don't sync between devices.
 - Clearing your browser data erases them, so download a backup now and then from **Settings → Your data**. You can restore it on any device.
 - Weather is optional. If you set a city or use your location, that place is sent to [Open-Meteo](https://open-meteo.com/) for the forecast. Using your location also sends it to [BigDataCloud](https://www.bigdatacloud.com/) to find the city name.
 
-## Run it yourself
+<a name="run"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-run-dark.webp"><img src="docs/art/head-run-light.webp" width="100%" alt="Run it yourself"></picture></h3>
 
 There is nothing to build. Download the files, then from their folder run:
 
