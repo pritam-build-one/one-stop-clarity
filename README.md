@@ -121,8 +121,8 @@ Open <http://localhost:8000> in your browser.
 <br>
 
 <a name="watch"></a>
-<h3><a href="https://www.youtube.com/shorts/bR6DiVV9CT8"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-watch-dark.webp"><img src="docs/art/head-watch-light.webp" width="100%" alt="Watch the short on YouTube"></picture></a></h3>
+<h3><a href="https://www.youtube.com/shorts/bR6DiVV9CT8"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-youtube-dark.webp"><img src="docs/art/head-youtube-light.webp" width="100%" alt="Watch the YouTube Short"></picture></a></h3>
 
-<p align="center"><a href="https://www.youtube.com/shorts/bR6DiVV9CT8"><img src="docs/art/short.webp" width="300" alt="Play the short: Your whole day in every new tab"></a></p>
+<p align="center"><a href="https://www.youtube.com/shorts/bR6DiVV9CT8"><img src="docs/art/short.webp" width="300" alt="Play the YouTube Short: Your whole day in every new tab"></a></p>
 
 <p align="center"><a href="https://www.youtube.com/shorts/bR6DiVV9CT8">Your whole day in every new tab</a>, on YouTube.</p>
