@@ -117,3 +117,10 @@ python3 -m http.server 8000
 ```
 
 Open <http://localhost:8000> in your browser.
+
+<br>
+
+<a name="watch"></a>
+<h3><a href="https://www.youtube.com/shorts/bR6DiVV9CT8"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-watch-dark.webp"><img src="docs/art/head-watch-light.webp" width="100%" alt="Watch the short on YouTube"></picture></a></h3>
+
+<p align="center"><a href="https://www.youtube.com/shorts/bR6DiVV9CT8">Your whole day in every new tab</a>, on YouTube.</p>
