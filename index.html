@@ -830,7 +830,7 @@ body:not([data-tab=today]) .top{align-items:center}
 .s-row>span,.s-row>label{flex:1;min-width:110px}.s-row small{display:block;font-size:.78rem;font-weight:450;line-height:1.35;color:var(--soft)}
 .s-ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-content:center;background:color-mix(in srgb,var(--accent) 14%,var(--card));color:var(--accent)}
 .s-go:hover{background:var(--tint)}.s-go:active{transform:none}
-.s-row .seg{margin:0;flex:0 1 220px}#modes{grid-template-columns:repeat(3,1fr)}#calChoice{grid-template-columns:1fr 1fr}
+.s-row .seg{margin:0;flex:0 1 220px}#modes{grid-template-columns:repeat(3,1fr)}#calChoice{flex-basis:238px;grid-template-columns:1fr .9fr 1.3fr}#calChoice button{font-size:.85rem}#settings .s-row>span:has(+#calChoice){min-width:64px}
 /* the currency field has the same width, height and shape as the switches above and below it */
 .s-sel{position:relative;flex:0 1 220px;min-width:0}
 .s-sel select{appearance:none;-webkit-appearance:none;display:block;width:100%;height:42px;margin:0;padding:0 40px 0 18px;border:0;border-radius:99px;background:var(--tint);color:inherit;font:inherit;font-size:.9rem;font-weight:600;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
@@ -846,7 +846,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.9,.3,1)}dialog[open]::backdro
 @media(max-width:760px){
   #settings,#slot{width:100%;max-width:none;margin:auto 0 0;border-radius:28px 28px 0 0}
   #settings{max-height:92dvh;padding-bottom:calc(24px + env(safe-area-inset-bottom))}#slot{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
-  .s-row{gap:8px 12px}.s-row>span{min-width:56px}.s-row .seg{flex-basis:186px}#settings #calChoice{flex-basis:150px}.s-row .seg button{font-size:.85rem}.s-sel{flex-basis:186px}.s-sel select{font-size:.85rem;padding:0 34px 0 15px}.s-sel svg{right:12px}.s-row>label{min-width:56px}.s-row #curNote{padding-left:50px}
+  .s-row{gap:8px 12px}.s-row>span{min-width:56px}.s-row .seg{flex-basis:186px}#settings #calChoice{flex-basis:100%}.s-row .seg button{font-size:.85rem}.s-sel{flex-basis:186px}.s-sel select{font-size:.85rem;padding:0 34px 0 15px}.s-sel svg{right:12px}.s-row>label{min-width:56px}.s-row #curNote{padding-left:50px}
 }
 /* mood graph on the dashboard */
 [data-tab=money] #moodCard{display:none}
@@ -863,12 +863,17 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.9,.3,1)}dialog[open]::backdro
 .m-mix i{min-width:4px}
 .mood-c.Calm,.m-mix .Calm{background:var(--in)}.mood-c.Good,.m-mix .Good{background:var(--accent)}.mood-c.Okay,.m-mix .Okay{background:color-mix(in srgb,var(--accent) 30%,var(--card))}.mood-c.Tired,.m-mix .Tired{background:var(--warn)}.mood-c.Stressed,.m-mix .Stressed{background:var(--out)}
 #moodSay{margin-top:12px;font-weight:550}
-#settings .s-group>#sampleNote{padding:14px 16px}
+.enter .dot.on b{animation:dPop .4s calc(.25s + var(--d)) cubic-bezier(.3,1.6,.5,1) backwards}
+.enter .week .dot.on::after,.dot.popped::after{animation:link .3s calc(.35s + var(--d)) ease-out backwards;transform-origin:left}.dot.popped::after{animation-delay:.1s}
+.lit .streak svg{transform-origin:50% 100%;animation:tabFlame .8s ease-in-out}
+.arrive{animation:rowIn .45s cubic-bezier(.2,.9,.3,1.1) backwards}.opening>ul .item,.opening>form{animation:rowIn .35s var(--d,.15s) cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes link{from{transform:scaleX(0)}}@keyframes rowIn{from{opacity:0;transform:translateY(-10px)}}
+#calMsg~.s-row{box-shadow:inset 0 1px var(--line)}
 /* sample entries */
 #sampleBar{display:none;align-items:center;gap:12px;padding:10px 10px 10px 18px;margin:12px 0;border-radius:20px;background:var(--tint)}
-#sampleBar p{flex:1;margin:0;font-size:.88rem;line-height:1.35}#sampleBar p span{display:block;color:var(--soft)}#sampleBar button{flex:none}
+#sampleBar p{flex:1;margin:0;font-size:.88rem;line-height:1.35}#sampleBar p span{display:block;color:var(--soft)}#sampleBar button{flex:none;background:var(--accent);color:var(--on)}
 [data-sample] #sampleBar{display:flex}
-#sampleNote{display:none;padding:12px 16px;margin:0}[data-sample] #sampleNote{display:block}
+body:not([data-sample]) #sampleOffSet{display:none}
 [data-sample] #sampleOn,[data-sample] #save,[data-sample] #load{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 :root{padding-top:env(safe-area-inset-top,0px)}
@@ -892,7 +897,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.9,.3,1)}dialog[open]::backdro
         <button class="primary" id="installBtn" aria-label="Install app"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Install app</span></button>
       </div>
     </div>
-    <div id="sampleBar"><p><b>Sample entries</b><span>Yours are safe. Remove these before adding real ones.</span></p><button type="button" id="sampleOff">Remove</button></div>
+    <div id="sampleBar"><p><b>Sample entries</b><span>Yours are safe. Remove these before adding real ones.</span></p><button type="button" id="sampleOff">Remove samples</button></div>
     <div class="nowrow">
       <section class="now-time" aria-label="Time"><b id="clock" role="timer">--:--</b><div><div class="sky" aria-hidden="true"><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path id="arc"/></svg><i id="sun"></i></div><div class="strip" id="strip" aria-hidden="true"></div><p id="nextUp" style="margin-top:10px"></p></div></section>
       <section class="now-date" aria-label="Date"><div class="d-top"><b id="dnum"></b><span id="today"></span></div><div><b id="dmon"></b><div id="wk" aria-hidden="true"></div></div></section>
@@ -1084,18 +1089,24 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.9,.3,1)}dialog[open]::backdro
 
   <h3>Calendar</h3>
   <div class="s-group">
-    <div class="s-row"><i class="s-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span>Send to</span><div class="seg" id="calChoice" role="group" aria-label="Calendar for your tasks"><button data-cal="google">Google</button><button data-cal="apple">Apple</button></div></div>
-    <button type="button" class="s-row s-go" id="icsAll"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></i><span>Download all upcoming tasks</span></button>
-    <p class="soft" id="calMsg" role="status"></p>
+    <div class="s-row"><i class="s-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span>Send to</span><div class="seg" id="calChoice" role="group" aria-label="Calendar for your tasks"><button data-cal="google">Google</button><button data-cal="apple">Apple</button><button data-cal="microsoft">Microsoft</button></div></div>
   </div>
 
   <h3>Your data</h3>
   <div class="s-group">
-    <button type="button" class="s-row s-go" id="sampleOn"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></i><span>Show sample entries<small>Your own entries stay as they are.</small></span></button>
-    <p class="soft" id="sampleNote">Remove the sample entries to back up or restore your own planner.</p>
+    <button type="button" class="s-row s-go" id="icsAll"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></i><span>Download all upcoming tasks<small>Saves your open tasks, from today on, as a file.</small></span></button>
+    <button type="button" class="s-row s-go" id="icsIn"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg></i><span>Import all upcoming tasks<small>Choose a file you downloaded above. It adds to your tasks.</small></span></button>
+    <input type="file" id="icsFile" accept=".ics" hidden>
+    <p class="soft" id="calMsg" role="status"></p>
     <button type="button" class="s-row s-go" id="save"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 3.500 5 6.500v5c0 4.300 3 7.500 7 9 4-1.500 7-4.700 7-9v-5ZM9 12l2.200 2.200L15.500 10"/></svg></i><span>Download a backup<small>Your planner is saved only in this browser.</small></span></button>
     <button type="button" class="s-row s-go" id="load"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.400-5.700M4 4v4h4"/></svg></i><span>Restore a backup</span></button>
     <input type="file" id="file" accept=".json" hidden><p class="soft" id="backMsg" role="status"></p>
+  </div>
+
+  <h3>Samples</h3>
+  <div class="s-group">
+    <button type="button" class="s-row s-go" id="sampleOn"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></i><span>Show sample entries<small>See how a filled-in planner looks.</small></span></button>
+    <button type="button" class="s-row s-go" id="sampleOffSet"><i class="s-ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></i><span>Remove sample entries<small>Your own entries come back. Backups work again after this.</small></span></button>
   </div>
 </dialog>
 <dialog id="slot" aria-labelledby="slotTitle">
@@ -1135,7 +1146,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.9,.3,1)}dialog[open]::backdro
 </dialog>
 <dialog id="calPick" aria-labelledby="calPickTitle">
   <h2 id="calPickTitle">Which calendar?</h2><p class="soft">Your choice is remembered. You can change it in Settings.</p>
-  <div class="buttons"><button data-cal="google">Google Calendar</button><button data-cal="apple">Apple Calendar</button></div>
+  <div class="buttons"><button data-cal="google">Google Calendar</button><button data-cal="apple">Apple Calendar</button><button data-cal="microsoft">Microsoft Calendar</button></div>
   <button class="linkish" id="calCancel">Cancel</button>
 </dialog>
 <dialog id="alarm" aria-labelledby="alarmTitle">
@@ -1198,7 +1209,7 @@ function normalize(d){
     out.mind[k]={mood:MOODS.includes(v.mood)?v.mood:'',text:s(v.text,300),...(checks(v.checks))};
   }
   for(const [k,v] of Object.entries(obj(d.focus)))if(isDay(k)&&v>0)out.focus[k]=Math.min(1440,v);
-  out.cal=['google','apple'].includes(d.cal)?d.cal:'';
+  out.cal=['google','apple','microsoft'].includes(d.cal)?d.cal:'';
   for(const [k,v] of Object.entries(obj(d.notes)))if(typeof v==='string')out.notes[k]=v;
   for(const [k,v] of Object.entries(obj(d.water)))if(Number.isFinite(v))out.water[k]=Math.min(30,Math.max(0,v));
   for(const [k,v] of Object.entries(obj(d.cup)))if(Number.isFinite(v))out.cup[k]=Math.min(2000,Math.max(50,v));
@@ -1326,6 +1337,7 @@ function renderCalendar(){
     b.onclick=()=>{sel=date;render()};
     cal.append(b);
   }
+  const id=document.body.dataset.tab+y+'-'+m;if(id!==calSeen){calSeen=id;cascade(cal,'.day',true)}
 }
 const unfinishedBefore=k=>Object.keys(S.tasks).filter(d=>d<k).reduce((n,d)=>n+S.tasks[d].filter(t=>!t.done).length,0);
 function renderDay(){
@@ -1414,6 +1426,7 @@ function renderTime(){
   box.replaceChildren(grid);box.scrollLeft=keepX;box.scrollTop=keepY;
   const id=S.tg+key(days[0]);
   if(id!==tgSeen&&box.offsetParent){
+    if(tgSeen){cascade(box,'.ev');cascade(box,'.tg-head',true)}
     tgSeen=id;
     const hasToday=days.some(d=>key(d)===todayKey), first=all.length?Math.min(...all.map(t=>t.start)):480;
     box.scrollTop=Math.max(0,Math.floor((hasToday?minutesNow()-60:first-30)/60)*HR-14);
@@ -1707,11 +1720,27 @@ function spinBloom(f,turns){
 $('greet').addEventListener('pointerover',e=>{const f=e.target.closest('.bloom');if(f&&e.pointerType==='mouse'&&!f.contains(e.relatedTarget))spinBloom(f,1)});
 $('greet').addEventListener('click',e=>{const f=e.target.closest('.bloom');if(f)spinBloom(f,2)});
 let entered;
+// Goal rings fill from where they were; a goal that was just opened, or a new row, slides in.
+const ringWas=new WeakMap();let openPop=null, rowPop=null, habitsWere=[S.habits,new Set(S.habits)], goalsWere=[S.goals,new Set(S.goals)];
+const fillRing=(node,from,to,wait=0)=>{if(!still.matches&&from!==to)node.animate([{'--p':from},{'--p':to}],{duration:800,delay:wait,easing:'cubic-bezier(.3,.9,.4,1)',fill:'backwards'})};
+// Rows and days come in one after another when a tab opens or the period changes, not on every edit.
+const waiting=new Map();   // a box that is out of view waits, once, until it is scrolled to
+const cascade=(box,what,pop)=>{
+  waiting.get(box)?.disconnect();waiting.delete(box);
+  if(still.matches||!box.offsetParent)return;
+  const run=()=>box.querySelectorAll(what).forEach((n,i)=>n.animate([{opacity:0,transform:pop?'scale(.6)':'translateY(10px)'},{}],{duration:320,delay:Math.min(i,40)*(pop?12:45),easing:'cubic-bezier(.2,.9,.3,1.2)',fill:'backwards'}));
+  const q=box.getBoundingClientRect();if(q.top<innerHeight&&q.bottom>0)return run();
+  const see=new IntersectionObserver(l=>{if(l[0].isIntersecting){see.disconnect();waiting.delete(box);run()}});waiting.set(box,see);see.observe(box);
+};
+let calSeen='';
+const added=(list,were)=>{const row=were[0]===list?list.find(x=>!were[1].has(x)):null;were[0]=list;were[1]=new Set(list);return row};
 function enter(){
   if(still.matches)return;
   let i=0;for(const c of document.querySelectorAll('.nowrow>section,.card'))if(c.offsetParent)c.style.setProperty('--e',Math.min(i++,8)*.06+'s');
   document.body.classList.remove('enter');document.body.offsetWidth;document.body.classList.add('enter');
   clearTimeout(entered);entered=setTimeout(()=>document.body.classList.remove('enter'),1300);
+  for(const id of ['habitRing','goalRing','rateRing'])if($(id).offsetParent)fillRing($(id),0,+$(id).style.getPropertyValue('--p'),250);
+  document.querySelectorAll('.goal').forEach((g,n)=>{if(g.offsetParent)fillRing(g,0,+g.style.getPropertyValue('--p'),300+Math.min(n,6)*90)});
   if(document.body.dataset.tab==='today'){roll($('mlNow').firstChild);riseSun();playWx();playMap()}
 }
 function pour(){
@@ -1766,9 +1795,10 @@ function renderHabits(){
   const ul=$('habits'), now=fromKey(todayKey);ul.textContent='';
   $('habitCount').textContent=S.habits.length?`${S.habits.filter(h=>h.days[todayKey]).length} of ${S.habits.length} done today${document.body.dataset.tab==='today'?'':' · tap a day to mark it'}`:'Tap a day to mark it done.';
   if(!S.habits.length)ul.append(el('li','empty','No habits yet. Start with one small thing.'));
+  const newHabit=added(S.habits,habitsWere);
   let best=0;const doneToday=S.habits.filter(h=>h.days[todayKey]).length;
   S.habits.forEach((h,i)=>{
-    const li=el('li','habit tone'+i%4), top=el('div','row'), week=el('div','week');
+    const li=el('li','habit tone'+i%4+(h===newHabit?' arrive':'')+(habitPop===i+todayKey&&h.days[todayKey]?' lit':'')), top=el('div','row'), week=el('div','week');
     let streak=0, d=h.days[todayKey]?now:addDays(now,-1);
     while(h.days[key(d)]){streak++;d=addDays(d,-1)}
     if(streak>best)best=streak;
@@ -1777,10 +1807,10 @@ function renderHabits(){
     run.append(streak?`${streak} day${streak>1?'s':''}`:'No streak yet');
     top.append(iconFor(h.text),editable(h),run,deleteButton(h.text,()=>remove(S.habits,i)));
     for(let n=6;n>=0;n--){
-      const day=addDays(now,-n), k=key(day), b=btn('dot'+(h.days[k]?' on':'')+(habitPop===i+k?' popped':'')+(n?'':' is-today'));
+      const day=addDays(now,-n), k=key(day), b=btn('dot'+(h.days[k]?' on':'')+(habitPop===i+k?' popped':'')+(n?'':' is-today'));b.style.setProperty('--d',(6-n)*.05+Math.min(i,6)*.07+'s');
       b.append(el('span','',fmt(day,{weekday:'narrow'})),el('b','',h.days[k]?'✓':day.getDate()));
       b.dataset.f=`h${i}-${n}`;b.setAttribute('aria-label',`${h.text}, ${day.toDateString()}`);b.setAttribute('aria-pressed',!!h.days[k]);
-      b.onclick=()=>{if(h.days[k])delete h.days[k];else{h.days[k]=1;habitPop=i+k}commit();habitPop=''};
+      b.onclick=()=>{habitPop=i+k;if(h.days[k])delete h.days[k];else h.days[k]=1;commit();habitPop=''};
       week.append(b);
     }
     li.append(top,week);ul.append(li);
@@ -1798,30 +1828,31 @@ function dueInfo(g){
 }
 function renderGoals(){
   const ul=$('goals');ul.textContent='';
-  const reached=S.goals.filter(g=>g.done).length;
+  const newGoal=added(S.goals,goalsWere), reached=S.goals.filter(g=>g.done).length;
   $('goalCount').textContent=S.goals.length?`${reached} of ${S.goals.length} reached`:'What are you working towards?';
   if(!S.goals.length)ul.append(el('li','empty','No goals yet. Add one and break it into steps.'));
   $('goalRing').style.setProperty('--p',S.goals.length?reached/S.goals.length*100:0);
   const soon=S.goals.filter(g=>g.due&&!g.done).sort((a,b)=>a.due<b.due?-1:1)[0];
   $('goalSay').textContent=soon?`Next: ${soon.text}, ${dueInfo(soon)[0].split(' · ')[1]}.`:S.goals.length&&reached===S.goals.length?'Every goal reached!':'';
   S.goals.forEach((g,i)=>{
-    const li=el('li',`goal tone${i%4}`+(g.done?' done':'')), sync=()=>{if(g.steps.length)g.done=g.steps.every(s=>s.done)};
+    const li=el('li',`goal tone${i%4}`+(g.done?' done':'')+(g===newGoal?' arrive':'')+(g===openPop?' opening':'')), sync=()=>{if(g.steps.length)g.done=g.steps.every(s=>s.done)};
     const stepsDone=g.steps.filter(s=>s.done).length, pct=g.done?100:g.steps.length?stepsDone/g.steps.length*100:0;
     li.append(checkRow(g,'g'+i,()=>{commit();if(g.done)party('Goal reached! 🌟')},()=>remove(S.goals,i),'div'));
     const meta=el('div','row meta'), [text,late]=dueInfo(g);
     const toggle=btn('',`${g.steps.length?`${stepsDone}/${g.steps.length} steps`:'Add steps'}`);
     toggle.insertAdjacentHTML('beforeend',ICON.down);
-    toggle.dataset.f='o'+i;toggle.setAttribute('aria-expanded',g.open);toggle.onclick=()=>{g.open=!g.open;commit()};
+    toggle.dataset.f='o'+i;toggle.setAttribute('aria-expanded',g.open);toggle.onclick=()=>{g.open=!g.open;openPop=g.open?g:null;commit();openPop=null};
     meta.append(el('span','soft'+(late?' late':''),text),toggle);
     const bar=el('div','bar'), fill=el('i');fill.style.width=pct+'%';bar.append(fill);
-    li.style.setProperty('--p',pct);const prog=el('div','g-prog');prog.append(bar,el('b','',Math.round(pct)+'%'));
+    li.style.setProperty('--p',pct);fillRing(li,ringWas.get(g)??pct,pct);ringWas.set(g,pct);const prog=el('div','g-prog');prog.append(bar,el('b','',Math.round(pct)+'%'));
     li.append(prog,meta);
     if(g.open){li.classList.add('open');
       const steps=el('ul'), form=el('form'), input=el('input');
       g.steps.forEach((s,j)=>steps.append(checkRow(s,`s${i}-${j}`,()=>{sync();commit();if(g.done)party('Goal reached! 🌟')},()=>remove(g.steps,j,sync))));
+      [...steps.children].forEach((x,j)=>{x.style.setProperty('--d',j*.06+'s');if(g.steps[j]===rowPop)x.classList.add('arrive')});
       input.type='text';input.required=true;input.maxLength=200;input.placeholder='Next small step';input.setAttribute('aria-label','New step');input.dataset.f='n'+i;
       form.append(input,el('button','primary','Add'));
-      form.onsubmit=e=>{e.preventDefault();const v=input.value.trim();if(!v)return;g.steps.push({text:v,done:false});g.done=false;input.value='';commit()};
+      form.onsubmit=e=>{e.preventDefault();const v=input.value.trim();if(!v)return;rowPop={text:v,done:false};g.steps.push(rowPop);g.done=false;input.value='';commit();rowPop=null};
       li.append(steps,form);
     }
     ul.append(li);
@@ -1930,7 +1961,7 @@ const mapView=new IntersectionObserver(l=>{
 },{threshold:.35});
 function playMap(){const m=$('mMap');clearTimeout(mapDone);m.classList.remove('go');m.classList.add('play');mapView.unobserve(m);mapView.observe(m)}
 function logTimer(ended){const k=key(ended);S.focus[k]=(S.focus[k]||0)+T.total/60;save();renderMind()}
-// ---------- Calendar (Google link, or an .ics file for Apple) ----------
+// ---------- Calendar (a Google or Microsoft link, or an .ics file for Apple) ----------
 const compact=k=>k.replace(/-/g,'');
 const nextDay=k=>key(addDays(fromKey(k),1));
 function openLink(href,file){
@@ -1955,10 +1986,17 @@ function downloadIcs(days,file){
 }
 function addToCalendar(cal,k,list){
   S.cal=cal;save();
+  const title=list.length>1?[...'Checklist: '+list.map(t=>t.text).join(', ')].slice(0,120).join(''):list[0].text;   // by character, so an emoji is never cut in half
   if(cal==='google'){
-    const title=list.length>1?('Checklist: '+list.map(t=>t.text).join(', ')).slice(0,120):list[0].text;
     openLink('https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:title,dates:list.length===1&&timed(list[0])?`${utc(k,list[0].start)}/${utc(k,list[0].end)}`:`${compact(k)}/${compact(nextDay(k))}`,details:list.map(t=>'• '+t.text+(timed(t)?` (${slotText(t)})`:'')).join('\n')}));
     toast('Press Save in Google Calendar to finish');
+  }else if(cal==='microsoft'){
+    // Outlook reads the notes as HTML, and shows a + where a space should be, so spaces are sent as %20.
+    const one=list.length===1&&timed(list[0]), iso=m=>{const d=fromKey(k);d.setHours(0,m,0,0);return d.toISOString().slice(0,19)+'Z'}, safe=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    const link=n=>'https://outlook.live.com/calendar/0/deeplink/compose?'+Object.entries({path:'/calendar/action/compose',rru:'addevent',subject:title,startdt:one?iso(list[0].start):k,enddt:one?iso(list[0].end):nextDay(k),...(one?{}:{allday:'true'}),body:[...list.slice(0,n).map(t=>'• '+safe(t.text)+(timed(t)?` (${slotText(t)})`:'')),...(n<list.length?[`and ${list.length-n} more`]:[])].join('<br>')}).map(([n,v])=>n+'='+encodeURIComponent(v)).join('&');
+    let n=list.length;while(n>1&&link(n).length>2000)n--;   // very long links may be refused
+    openLink(link(n));
+    toast('Press Save in Outlook to finish');
   }else{
     downloadIcs([[k,list]],`one-stop-clarity-${k}.ics`).then(ok=>ok&&toast('Open the downloaded file to add it to Apple Calendar'));
   }
@@ -2298,6 +2336,7 @@ function renderDash(){
   renderDoneCal(p,moved);
   renderMood(p);
   renderPayments(p);
+  if(grow){cascade($('dHero'),'#headline');cascade($('insights'),'li');cascade($('doneCal'),'.dc>.cell,.mini',true);cascade($('moodCard'),'#moodMix i,#moodKeys span',true);cascade($('payList'),'.pay')}
 }
 
 function setTab(tab){
@@ -2449,7 +2488,7 @@ $('calCancel').onclick=()=>$('calPick').close();
 $('icsAll').onclick=()=>{
   const days=Object.keys(S.tasks).filter(k=>k>=todayKey).sort().map(k=>[k,S.tasks[k].filter(t=>!t.done)]).filter(d=>d[1].length);
   if(!days.length){$('calMsg').textContent='No upcoming open tasks.';return}
-  save();downloadIcs(days,'one-stop-clarity-upcoming.ics').then(ok=>{if(ok)$('calMsg').textContent='Downloaded. Open the file, or import it in Google Calendar on a computer.'});
+  save();downloadIcs(days,'one-stop-clarity-upcoming.ics').then(ok=>{if(ok)$('calMsg').textContent='Downloaded. Open the file, or import it in Google Calendar or Outlook on a computer.'});
 };
 
 for(const b of document.querySelectorAll('[data-range]'))b.onclick=()=>{range=b.dataset.range;showAll=false;settle();render()};
@@ -2604,6 +2643,41 @@ $('cityForm').onsubmit=async e=>{
 };
 
 $('save').onclick=()=>saveFile(`one-stop-clarity-backup-${todayKey}.json`,JSON.stringify(S),'application/json');
+// Reads the planner's own calendar file. Null means it is some other file.
+function readIcs(text){
+  const out=[], lines=text.replace(/\r?\n[ \t]/g,'').split(/\r?\n/);let e=null;
+  const when=v=>{const m=/^(\d{4})(\d\d)(\d\d)(?:T(\d\d)(\d\d)(\d\d)Z)?$/.exec(v||'');if(!m)return null;
+    const d=m[4]?new Date(Date.UTC(m[1],m[2]-1,m[3],m[4],m[5])):new Date(m[1],m[2]-1,m[3]);return isNaN(d)?null:{d,timed:!!m[4]}};
+  for(const line of lines){
+    if(line==='BEGIN:VEVENT')e={};
+    else if(line==='END:VEVENT'&&e){
+      const id=/^([\w-]+)@bloom-planner$/.exec(e.UID||''), a=when(e.DTSTART), b=when(e.DTEND), title=(e.SUMMARY||'').replace(/\\([\\;,nN])/g,(_,c)=>/n/i.test(c)?' ':c).trim(), text=[...title].slice(0,200).join('');
+      if(id&&a&&title){
+        const start=a.d.getHours()*60+a.d.getMinutes(), end=b?Math.min(1440,start+Math.round((b.d-a.d)/6e4)):0;
+        out.push({k:key(a.d),t:{text,done:false,id:id[1],...(a.timed&&isSlot(start,end)?{start,end}:{})}});
+      }
+      e=null;
+    }else if(e){const m=/^([A-Z-]+)[^:]*:(.*)$/.exec(line);if(m)e[m[1]]=m[2]}
+  }
+  return out.length?out:null;
+}
+$('icsIn').onclick=()=>{if(sampling)$('calMsg').textContent='Remove the sample entries first, so your tasks go into your own planner.';else $('icsFile').click()};
+$('icsFile').onchange=async e=>{
+  const file=e.target.files[0], say=t=>$('calMsg').textContent=t;if(!file)return;
+  let found=null;try{found=readIcs(await file.text())}catch(x){}
+  e.target.value='';
+  if(!found)return say('That file has no tasks from One Stop Clarity. Choose the file from Download all upcoming tasks.');
+  // A task that is already here, even if it was moved, renamed or ticked, is left as it is.
+  const same=(k,t)=>[k,t.text,t.start,t.end].join('|'), all=Object.entries(S.tasks), ids=new Set(all.flatMap(([,l])=>l.map(t=>t.id))), here=new Set(all.flatMap(([k,l])=>l.map(t=>same(k,t))));
+  let added=0, had=0, past=0;
+  for(const {k,t} of found){
+    if(ids.has(t.id)||here.has(same(k,t)))had++;
+    else if(k<todayKey)past++;
+    else{(S.tasks[k]??=[]).push(t);ids.add(t.id);added++}
+  }
+  if(added)commit();
+  say([added?`Added ${plural(added,'task')}.`:'Nothing new to add.',had&&`${had} already in your planner.`,past&&`${past} skipped because the day has passed.`].filter(Boolean).join(' '));
+};
 $('load').onclick=()=>$('file').click();
 $('file').onchange=async e=>{
   try{
@@ -2752,6 +2826,7 @@ function swapSamples(on,data){
   toast(on?'Sample entries are showing':'Samples removed',on?undefined:()=>swapSamples(true,was));
 }
 $('sampleOff').onclick=()=>swapSamples(false);
+$('sampleOffSet').onclick=()=>{$('settings').close();swapSamples(false)};
 $('sampleOn').onclick=()=>{$('settings').close();swapSamples(true)};
 setCurrency();theme();render();tick();setInterval(tick,1000);enter();
 {const go=()=>setTimeout(()=>requestAnimationFrame(()=>{const f=document.querySelector('#greet .bloom');if(f&&!f.getAnimations().length)spinBloom(f,1)}),900);
