@@ -1,6 +1,6 @@
 <a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/banner-dark.webp"><img src="docs/art/banner-light.webp" width="100%" alt="One Stop Clarity. Your whole day, in one place. On your phone and laptop, with no sign-ups needed."></picture></a>
 
-<p align="center"><br><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/open-dark.webp"><img src="docs/art/open-light.webp" width="230" alt="Open the live app"></picture></a>&nbsp;&nbsp;<a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/get-dark.webp"><img src="docs/art/get-light.webp" width="146" alt="Install it"></picture></a></p>
+<p align="center"><br><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/open-dark.webp"><img src="docs/art/open-light.webp" width="230" alt="Open the live app"></picture></a>&nbsp;&nbsp;<a href="https://chromewebstore.google.com/detail/one-stop-clarity/iaeccbogafojdhlgdlmbeidabmfmniib"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/add-dark.webp"><img src="docs/art/add-light.webp" width="206" alt="Add to Chrome"></picture></a>&nbsp;&nbsp;<a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/get-dark.webp"><img src="docs/art/get-light.webp" width="146" alt="Install it"></picture></a></p>
 
 <p align="center">Tasks, calendar, habits, goals, water, a focus timer and money, all in one place.<br>Pick a part to see it in action. Click any animation to try it in the live app.</p>
 
@@ -15,12 +15,24 @@
 <a href="#phone"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/tile-phone-dark.webp"><img src="docs/art/tile-phone-light.webp" width="49%" alt="On your phone"></picture></a>
 </p>
 
+<a name="new"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-new-dark.webp"><img src="docs/art/head-new-light.webp" width="100%" alt="New in 1.0.1"></picture></h3>
+
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/new.gif" width="100%" alt="Choosing Microsoft Calendar in Settings, then the rows for downloading and importing upcoming tasks"></a></p>
+
+- **Microsoft Calendar:** send tasks to a personal Outlook calendar, as well as Google and Apple.
+- **Bring your tasks with you:** download all your upcoming tasks as a file, then import it on another device. It adds to what's there and skips anything you already have.
+- **More movement:** goal rings fill, habit days link up, and days, weeks and months slide in as you switch.
+- **Tidier settings:** everything about your data is in one place, and sample entries can be removed there too.
+
+<br>
+
 <a name="today"></a>
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-today-dark.webp"><img src="docs/art/head-today-light.webp" width="100%" alt="Today"></picture></h3>
 
-<p align="center">Type <b>Swim 5 to 6 pm</b> and it lands in the right time slot. Your focus timer, water and habits are on the same screen.</p>
+<p align="center">Type <b>Product demo 3 to 4 pm</b> and it lands in the right time slot. Your focus timer, water and habits are on the same screen.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/today.gif" width="100%" alt="Ticking off a task, adding a swim from 5 to 6 pm, and logging a glass of water"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/today.gif" width="100%" alt="Ticking off a task, adding a product demo from 3 to 4 pm, and logging a glass of water"></a></p>
 
 <br>
 
@@ -29,7 +41,7 @@
 
 <p align="center">The whole month beside your day or week in time slots.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/calendar.gif" width="100%" alt="Switching between the week and day views, then moving between months"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/calendar.gif" width="100%" alt="Switching between the week and day views, then moving between months"></a></p>
 
 <br>
 
@@ -38,7 +50,7 @@
 
 <p align="center">Keep streaks going, and split big goals into small steps.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/habits.gif" width="100%" alt="Marking a habit done for today, then finishing a step of a goal"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/habits.gif" width="100%" alt="Marking a habit done for today, then finishing a step of a goal"></a></p>
 
 <br>
 
@@ -47,7 +59,7 @@
 
 <p align="center">Log income and spending in a few taps, and see where it went.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/money.gif" width="100%" alt="Adding a food expense, then looking at where the money went"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/money.gif" width="100%" alt="Adding a food expense, then looking at where the money went"></a></p>
 
 <br>
 
@@ -56,7 +68,7 @@
 
 <p align="center">Check in each morning, afternoon and evening, and notice how your weeks feel.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/review.gif" width="100%" alt="Choosing a mood for the afternoon and the evening"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/review.gif" width="100%" alt="Choosing a mood for the afternoon and the evening"></a></p>
 
 <br>
 
@@ -65,7 +77,7 @@
 
 <p align="center">Look back over your week, month, quarter or year.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/dashboard.gif" width="100%" alt="Switching between week, quarter and month, then scrolling through the charts"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/dashboard.gif" width="100%" alt="Switching between week, quarter and month, then scrolling through the charts"></a></p>
 
 <br>
 
@@ -74,7 +86,7 @@
 
 <p align="center">Four colours, day or night.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/themes.gif" width="100%" alt="Turning on night mode and trying the rose, green and blue themes"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/themes.gif" width="100%" alt="Turning on night mode and trying the rose, green and blue themes"></a></p>
 
 <br>
 
@@ -83,11 +95,18 @@
 
 <p align="center">The same planner, with everything within reach of your thumb.</p>
 
-<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/phone.gif" width="320" alt="Moving between the Today, Calendar, Habits and Money tabs on a phone"></a></p>
+<p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><img src="docs/tour/phone.gif" width="320" alt="Moving between the Today, Calendar, Habits and Money tabs on a phone"></a></p>
 
 <br>
 
 <p align="center"><sub>The animations use made-up entries.</sub></p>
+
+<a name="chrome"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-chrome-dark.webp"><img src="docs/art/head-chrome-light.webp" width="100%" alt="One click away in Chrome"></picture></h3>
+
+[Add One Stop Clarity to Chrome](https://chromewebstore.google.com/detail/one-stop-clarity/iaeccbogafojdhlgdlmbeidabmfmniib), then click its icon in the toolbar. Your planner opens in its own tab, and your normal new tab page stays as it is. Pin the icon to keep it close.
+
+The Chrome version leaves out weather, and keeps its own entries, separate from the web app.
 
 <a name="install"></a>
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="docs/art/head-install-dark.webp"><img src="docs/art/head-install-light.webp" width="100%" alt="Install it"></picture></h3>
@@ -105,6 +124,7 @@ It's a web app, so there is no app store involved. Open the [live app](https://p
 
 - Entries are saved in your browser, on the device you're using. They don't sync between devices.
 - Clearing your browser data erases them, so download a backup now and then from **Settings → Your data**. You can restore it on any device.
+- When you send a task to Google or Microsoft Calendar, its details open in that calendar for you to save.
 - Weather is optional. If you set a city or use your location, that place is sent to [Open-Meteo](https://open-meteo.com/) for the forecast. Using your location also sends it to [BigDataCloud](https://www.bigdatacloud.com/) to find the city name.
 
 <a name="run"></a>
